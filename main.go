@@ -19,6 +19,7 @@ func main() {
 		fmt.Fprintln(os.Stderr, "Error:" , err)
 		os.Exit(1)
 	}
-	result := string(data)
+	result := processText(string(data))
 	err = os.WriteFile(os.Args[2], []byte(result), 0644)
 }
+
