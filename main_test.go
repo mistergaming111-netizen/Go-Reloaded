@@ -23,3 +23,15 @@ func TestCapitalize(t *testing.T) {
 		t.Errorf("obtenu %q, attendu Bridge", got)
 	}
 }
+
+func TestConvert(t *testing.T) {
+	if got := convertBase("1E", 16); got != "30" {
+		t.Errorf("obtenu %q, attendu 30", got)
+	}
+	if got := convertBase("10", 2); got != "2" {
+    t.Errorf("obtenu %q, attendu 2", got)
+	}
+	if got := convertBase("zz", 16); got != "zz" {
+    t.Errorf("obtenu %q, attendu zz", got)
+	}
+}
